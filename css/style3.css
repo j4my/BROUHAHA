@@ -1,0 +1,93 @@
+@font-face {
+  font-family: "Bartle"; /*choix du mot clef */
+  src: url("../polices2/BBHBartle-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+@font-face {
+  font-family: "Sixcaps"; /*choix du mot clef */
+  src: url("../polices2/SixCaps-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+@font-face {
+  font-family: "Squada"; /*choix du mot clef */
+  src: url("../polices2/SquadaOne-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+
+header {
+  position: absolute;
+  width: 100vw;
+  background-color: rgb(0, 0, 0);
+  padding: 10px;
+  z-index: 40;
+  font-family: "Squada";
+}
+
+body {
+
+  display: inline-grid;
+  grid-template-columns: repeat(80, 10px); /*nbr + taille collones */
+  gap: 16px; 
+  grid-auto-rows: 8px; /*hauteurs des lignes */
+  background-color: rgb(0, 0, 0);
+/* width :100vw;
+height: 2000px;
+overflow: scroll; */
+  /* background-color: pink; */ 
+}
+
+p{
+  opacity: 0;
+  animation-name: boing; /*Une même animation pour tous les blocs de texte*/
+  animation-duration: 2s;
+  animation-iteration-count: 19;
+  animation-direction: alternate;
+}
+
+@keyframes boing {
+  from {
+    opacity: 0;
+    filter: drop-shadow(0px 0px 0px rgb(0, 0, 0));
+    font-size: 40px;
+  }
+
+  to {
+    opacity: 1;
+    filter: drop-shadow(40px 40px 400px rgb(107, 16, 0));
+    font-size: 80px;
+  }
+}
+
+
+
+.bartle{
+	font-family : "Bartle";
+}
+.sixcaps{
+    font-family: "Sixcaps";
+    /* filter: drop-shadow(0px 0px 10px red); */
+}
+
+.squada{
+    font-family : "Squada";
+    /* filter: blur(10px); */
+}
+
+
+.jersey{
+    /* filter: blur(5px); */
+    font-family: "Jersey";
+    /* filter: blur(10px); */
+    /* animation-name: ombre;  */
+  /* animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate; */
+}
+
+.ellipse{
+    font-family: "Ellipse";
+    /* filter: blur(10px); */
+}
+
+.nudles{
+    font-family: "Nudles";
+    /* filter: blur(10px); */
+}

@@ -1,0 +1,58 @@
+@font-face {
+  font-family: "Bartle"; /*choix du mot clef */
+  src: url("../polices2/BBHBartle-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+@font-face {
+  font-family: "Squada"; /*choix du mot clef */
+  src: url("../polices2/SquadaOne-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+@font-face {
+  font-family: "Anonymous"; /*choix du mot clef */
+  src: url("../polices2/AnonymousPro-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+header {
+  position: absolute;
+  width: 100vw;
+  background-color: rgb(0,120,215);
+  padding: 10px;
+  z-index: 40;
+  font-family: "Squada";
+  font-size: 20px;
+}
+
+body {
+  display: block;
+  grid-template-columns: repeat(80, 10px); /*nbr + taille collones */
+  gap: 16px; 
+  grid-auto-rows: 8px; /*hauteurs des lignes */
+  background-color: rgb(30, 34, 61);
+  font-family: "Anonymous";
+  font-size: 50px;
+  line-height: 10px;
+  color: rgb(78, 125, 255);
+  /* margin-top: 100px; */
+}
+p{        
+  animation-name: defilement;
+  animation-duration: 4s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+#marge{
+  width: 100%;
+  height: 100px;
+}
+
+@keyframes defilement {
+        from{
+                line-height: 10px;
+                filter: blur(0px) drop-shadow(100px -70px 10px rgb(255, 255, 255));
+        }
+
+        to{
+                line-height: 100px;
+                filter: blur(10px) drop-shadow(0px 0px 1px rgb(80, 137, 237));
+        }
+}

@@ -1,0 +1,173 @@
+@font-face {
+  font-family: "Faster"; /*choix du mot clef */
+  src: url("../polices/FasterOne-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Muellerhoff"; /*choix du mot clef */
+  src: url("../polices/HerrVonMuellerhoff-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Honk"; /*choix du mot clef */
+  src: url("../polices/Honk-Regular-VariableFont_MORF\,SHLN.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Jersey"; /*choix du mot clef */
+  src: url("../polices/Jersey10Charted-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Ellipse"; /*choix du mot clef */
+  src: url("../polices/Ellipse.otf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Nudles"; /*choix du mot clef */
+  src: url("../polices/Nudles-Bold.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+
+@font-face {
+  font-family: "Squada"; /*choix du mot clef */
+  src: url("../polices2/SquadaOne-Regular.ttf");  /*attention il faut bien ajouter '../' si besoin */
+}
+header {
+  position: absolute;
+  width: 100vw;
+  background-color: rgb(164, 214, 244);
+  padding: 10px;
+  z-index: 40;
+  font-family: "Squada";
+}
+
+body {
+  width: 900px;
+  display: inline-grid;
+  grid-template-columns: repeat(80, 10px); /*nbr + taille collones */
+  gap: 16px; 
+  grid-auto-rows: 33px; /*hauteurs des lignes */
+  background-color: rgb(231, 171, 248);
+  width: 100px;
+  cursor: zoom-in;
+  /* background-color: pink; */
+}
+
+@keyframes ombre {
+  from {
+    filter: drop-shadow(0px 0px 500px rgb(255, 255, 255));
+    /* gap: 10px; */
+    
+    filter: contrast(3);
+    /* filter: invert(100); */
+    /* grid-auto-rows: 5px; */
+    /* background-color: pink; */
+  }
+
+  to {
+    filter: drop-shadow(0px 0px 0px rgb(0, 0, 0));
+    /* gap: 1px; */
+    filter: contrast(1);
+    /* filter: invert(0); */
+    /* grid-auto-rows: 50px; */
+    /* background-color: blue; */
+  }
+}
+
+main{
+  display: none;
+}
+
+/* p{
+  margin-bottom: 15px;
+  color:aliceblue
+  } */
+  
+  
+  .un{
+      filter: blur(10px) contrast(10  );
+      font-size: 50px;
+      transition-duration: 3s;
+      /* opacity: 1; */
+      /* color: rgb(130, 189, 225); */
+      z-index: 10;
+    }
+    
+  .un:hover{
+      filter: blur(0px) contrast(5) drop-shadow(0px 0px 400px rgb(0, 0, 0));
+      z-index: 15;
+      font-size: 100px;
+      /* filter: drop-shadow(0px 0px 400px rgb(255, 255, 255)); */
+  }
+    
+    /* .trespetit{
+      font-size: 10px;
+    } */
+  
+    /* .trespetit:hover{
+      opacity: 0;
+      transition-duration: 2s;
+    } */
+  /* .petit{
+    font-size: 20px;
+  } */
+
+  /* .petit:hover{
+    opacity: 0;
+    transition-duration: 2s;
+  } */
+  /* .moyen{
+    font-size: 30px;
+  } */
+  /* .moyen:hover{
+    opacity: 0;
+    transition-duration: 2s;
+  } */
+    /* .grand{
+    font-size: 40px;
+  } */
+    /* .grand:hover{
+        opacity: 0;
+    transition-duration: 2s;
+  } */
+  /* .tresgrand{
+    font-size: 50px;
+  } */
+  
+  /* .tresgrand:hover{
+    opacity: 0;
+    transition-duration: 2s;
+  } */
+/* .faster{
+	font-family : "Faster";
+} */
+/* .honk{
+    font-family: "Honk";
+    filter: drop-shadow(0px 0px 10px red);
+} */
+
+.muellerhoff{
+    font-family : "Muellerhoff";
+    filter: blur(10px);
+}
+
+
+.jersey{
+    /* filter: blur(5px); */
+    font-family: "Jersey";
+    filter: blur(10px);
+    /* animation-name: ombre;  */
+  /* animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate; */
+}
+
+.ellipse{
+    font-family: "Ellipse";
+    filter: blur(10px);
+}
+
+.nudles{
+    font-family: "Nudles";
+    filter: blur(10px);
+}
